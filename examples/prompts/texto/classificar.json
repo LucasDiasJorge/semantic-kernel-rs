@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "tipo": { "type": "string", "enum": ["elogio", "duvida", "reclamacao"] },
+    "urgente": { "type": "boolean", "description": "O cliente está parado ou perdendo dinheiro?" }
+  },
+  "required": ["tipo", "urgente"],
+  "additionalProperties": false
+}

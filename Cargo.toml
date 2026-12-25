@@ -1,0 +1,23 @@
+[package]
+name = "crivo-kernel"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+description = "Um semantic kernel em Rust: plugins, funções, agentes e filtros, sobre o Claude Code, o GitHub Copilot ou o motor que você trouxer."
+license = "MIT"
+repository = "https://github.com/LucasDiasJorge/crivo-kernel"
+readme = "README.md"
+keywords = ["ai", "agents", "semantic-kernel", "claude", "llm"]
+categories = ["api-bindings", "development-tools"]
+exclude = [".github"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+# O JSON Schema sai do tipo Rust: a resposta e o formato pedido nunca divergem.
+schemars = "1"
+# O servidor MCP local que mostra as suas funções Rust ao modelo (mcp.rs).
+tiny_http = "0.12"
+# O token desse servidor e o nome das pastas temporárias.
+getrandom = "0.3"
