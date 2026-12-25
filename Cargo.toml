@@ -1,11 +1,11 @@
 [package]
-name = "crivo-kernel"
+name = "semantic-kernel-rs"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.77"
 description = "Um semantic kernel em Rust: plugins, funções, agentes e filtros, sobre o Claude Code, o GitHub Copilot ou o motor que você trouxer."
 license = "MIT"
-repository = "https://github.com/LucasDiasJorge/crivo-kernel"
+repository = "https://github.com/LucasDiasJorge/semantic-kernel-rs"
 readme = "README.md"
 keywords = ["ai", "agents", "semantic-kernel", "claude", "llm"]
 categories = ["api-bindings", "development-tools"]

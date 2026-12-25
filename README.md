@@ -1,13 +1,13 @@
-# crivo-kernel
+# semantic-kernel-rs
 
 Um *semantic kernel* em Rust: você registra funções, monta agentes e o kernel cuida do resto, que é montar o prompt, chamar o modelo, deixar o modelo chamar as suas funções e ler a resposta num tipo Rust.
 
-A ideia é a do [Semantic Kernel](https://github.com/microsoft/semantic-kernel) do C#. O modelo é acessado pelo **Claude Code** ou pelo **GitHub Copilot CLI** que você já tem instalado, sem chave de API no seu programa. Para outro modelo, [traga o seu motor](#outro-motor-e-testes).
+A ideia é a do [Semantic Kernel](https://github.com/microsoft/semantic-kernel) do C#, mas este é um projeto independente, sem ligação com a Microsoft. O modelo é acessado pelo **Claude Code** ou pelo **GitHub Copilot CLI** que você já tem instalado, sem chave de API no seu programa. Para outro modelo, [traga o seu motor](#outro-motor-e-testes).
 
 ## Instalar
 
 ```sh
-cargo add --git https://github.com/LucasDiasJorge/crivo-kernel
+cargo add --git https://github.com/LucasDiasJorge/semantic-kernel-rs
 cargo add serde --features derive   # para funções e respostas com tipo
 cargo add schemars@1
 ```
@@ -17,7 +17,7 @@ Precisa do Rust 1.77 ou mais novo e do CLI do motor com login feito: `npm instal
 ## Começar
 
 ```rust,no_run
-use crivo_kernel::prelude::*;
+use semantic_kernel_rs::prelude::*;
 
 fn main() -> Resultado<()> {
     let kernel = Kernel::construtor().motor(ClaudeCode::novo()).construir()?;
@@ -32,7 +32,7 @@ fn main() -> Resultado<()> {
 O tipo da entrada diz os parâmetros, e os comentários `///` viram a descrição que o modelo lê. Um erro da função volta para o modelo, que decide o que fazer.
 
 ```rust,no_run
-use crivo_kernel::prelude::*;
+use semantic_kernel_rs::prelude::*;
 use schemars::JsonSchema;
 use serde::Deserialize;
 
@@ -63,7 +63,7 @@ A mesma função serve para o seu código (`kernel.invocar("pedidos.situacao", a
 ## Resposta num tipo Rust
 
 ```rust,no_run
-use crivo_kernel::prelude::*;
+use semantic_kernel_rs::prelude::*;
 use schemars::JsonSchema;
 use serde::Deserialize;
 
@@ -102,7 +102,7 @@ prompts/texto/
 ```
 
 ```rust,no_run
-# use crivo_kernel::prelude::*;
+# use semantic_kernel_rs::prelude::*;
 # fn main() -> Resultado<()> {
 let kernel = Kernel::construtor()
     .motor(ClaudeCode::novo())
@@ -119,7 +119,7 @@ Para levar o prompt dentro do binário: `Funcao::de_markdown("resumir", include_
 Código seu antes e depois de cada pedido ao modelo e de cada função: medir custo, pedir aprovação, mudar o prompt. Um erro barra.
 
 ```rust,no_run
-# use crivo_kernel::prelude::*;
+# use semantic_kernel_rs::prelude::*;
 struct Custo;
 impl Filtro for Custo {
     fn depois_da_resposta(&self, pedido: &Pedido, resposta: &mut Resposta) -> Resultado<()> {
@@ -148,7 +148,7 @@ let resposta = tokio::task::spawn_blocking(move || kernel.executar_com(&agente, 
 Um motor é um tipo com um método, ou uma closure. É assim que se liga uma API HTTP ou um modelo local, e que se testa sem gastar token:
 
 ```rust
-use crivo_kernel::prelude::*;
+use semantic_kernel_rs::prelude::*;
 
 fn main() -> Resultado<()> {
     let kernel = Kernel::construtor()
@@ -163,7 +163,7 @@ Um motor próprio que aceita funções as lista com `ctx.funcoes()` e as roda co
 
 ## Para quem vem do C#
 
-| Semantic Kernel | crivo-kernel |
+| Semantic Kernel | semantic-kernel-rs |
 |---|---|
 | `Kernel.CreateBuilder()` | `Kernel::construtor()` |
 | `IChatCompletionService` | `Motor`: `ClaudeCode`, `Copilot` ou o seu |

@@ -24,7 +24,7 @@ pub use kernel::{ConstrutorDoKernel, Kernel};
 pub use motor::{Contexto, DefinicaoDeFuncao, Motor, Pedido, Resposta, Uso};
 pub use motores::{ClaudeCode, Copilot};
 
-/// Tudo o que se usa no dia a dia: `use crivo_kernel::prelude::*;`.
+/// Tudo o que se usa no dia a dia: `use semantic_kernel_rs::prelude::*;`.
 pub mod prelude {
     pub use crate::{
         args, Agente, Argumentos, ClaudeCode, Contexto, Controle, Copilot, Erro, Filtro, Funcao, Kernel, Motor, Pedido,

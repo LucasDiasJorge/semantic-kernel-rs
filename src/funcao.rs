@@ -44,7 +44,7 @@ impl Funcao {
     /// campos viram a descrição que o modelo lê, e um `Option` é opcional.
     ///
     /// ```
-    /// use crivo_kernel::prelude::*;
+    /// use semantic_kernel_rs::prelude::*;
     /// use schemars::JsonSchema;
     /// use serde::Deserialize;
     ///
@@ -89,7 +89,7 @@ impl Funcao {
     /// Para escolher modelo, instruções ou formato da resposta, use [`Agente::como_funcao`].
     ///
     /// ```
-    /// # use crivo_kernel::prelude::*;
+    /// # use semantic_kernel_rs::prelude::*;
     /// let resumir = Funcao::semantica("resumir", "Resume um texto", "Resuma em {{frases}} frases:\n\n{{texto}}");
     /// ```
     pub fn semantica(nome: impl Into<String>, descricao: impl Into<String>, template: impl Into<String>) -> Self {

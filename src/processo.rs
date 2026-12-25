@@ -175,7 +175,7 @@ pub(crate) struct PastaTemporaria(PathBuf);
 
 impl PastaTemporaria {
     pub fn nova() -> Resultado<Self> {
-        let pasta = std::env::temp_dir().join(format!("crivo-kernel-{}", aleatorio()?));
+        let pasta = std::env::temp_dir().join(format!("semantic-kernel-rs-{}", aleatorio()?));
         #[allow(unused_mut)]
         let mut criador = std::fs::DirBuilder::new();
         #[cfg(unix)]

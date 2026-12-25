@@ -12,7 +12,7 @@ use crate::motor::{Pedido, Resposta};
 /// Implemente só o que precisa. Os filtros rodam na ordem em que foram registrados.
 ///
 /// ```
-/// use crivo_kernel::prelude::*;
+/// use semantic_kernel_rs::prelude::*;
 ///
 /// /// Ninguém apaga nada sem uma pessoa autorizar.
 /// struct SemApagar;

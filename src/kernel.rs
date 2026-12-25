@@ -34,7 +34,7 @@ struct Interno {
 /// O ponto de entrada. É barato de clonar e pode ir para outras threads.
 ///
 /// ```no_run
-/// use crivo_kernel::prelude::*;
+/// use semantic_kernel_rs::prelude::*;
 ///
 /// let kernel = Kernel::construtor().motor(ClaudeCode::novo()).construir()?;
 /// println!("{}", kernel.perguntar("Explique {{assunto}} em uma frase.", args! { "assunto" => "RAII" })?);
@@ -156,7 +156,7 @@ impl Kernel {
     /// Chama `plugin.funcao`, nativa ou semântica, e lê o resultado como `T`.
     ///
     /// ```
-    /// # use crivo_kernel::prelude::*;
+    /// # use semantic_kernel_rs::prelude::*;
     /// # use serde_json::json;
     /// let kernel = Kernel::construtor()
     ///     .plugin(Plugin::novo("sistema").funcao(Funcao::nativa("versao", "A versão", |_: Vazio| Ok("1.0"))))

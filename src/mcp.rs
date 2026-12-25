@@ -213,7 +213,7 @@ fn responder(mensagem: &Value, ctx: &Contexto) -> Option<Value> {
             json!({
                 "protocolVersion": VERSOES.iter().find(|v| **v == pedida).unwrap_or(&VERSOES[0]),
                 "capabilities": { "tools": {} },
-                "serverInfo": { "name": "crivo-kernel", "version": env!("CARGO_PKG_VERSION") }
+                "serverInfo": { "name": "semantic-kernel-rs", "version": env!("CARGO_PKG_VERSION") }
             })
         }
         "ping" => json!({}),

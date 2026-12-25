@@ -23,7 +23,7 @@ use crate::kernel::Kernel;
 /// Uma closure com esta forma já é um motor. É assim que se testa sem gastar token:
 ///
 /// ```
-/// use crivo_kernel::prelude::*;
+/// use semantic_kernel_rs::prelude::*;
 ///
 /// let kernel = Kernel::construtor()
 ///     .motor(|pedido: &Pedido, _: &Contexto| Ok(Resposta::de_texto(pedido.mensagem.to_uppercase())))

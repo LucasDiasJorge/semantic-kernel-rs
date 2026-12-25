@@ -3,8 +3,8 @@
 use std::sync::{Arc, Mutex};
 use std::time::Duration;
 
-use crivo_kernel::prelude::*;
 use schemars::JsonSchema;
+use semantic_kernel_rs::prelude::*;
 use serde::Deserialize;
 use serde_json::{json, Value};
 
@@ -260,7 +260,7 @@ fn parada_e_prazo_chegam_ao_motor() {
 
 #[test]
 fn construir_pega_os_erros_antes_de_gastar_token() {
-    let erro = |c: crivo_kernel::ConstrutorDoKernel| c.construir().unwrap_err().to_string();
+    let erro = |c: semantic_kernel_rs::ConstrutorDoKernel| c.construir().unwrap_err().to_string();
     let com = |f: Funcao| Kernel::construtor().motor(eco).plugin(Plugin::novo("p").funcao(f));
     assert!(erro(Kernel::construtor().plugin(mat()).plugin(mat())).contains("duas vezes"));
     assert!(erro(com(Funcao::semantica("com-hifen", "", "x"))).contains("com-hifen"));

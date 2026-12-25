@@ -21,18 +21,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6e4de3bc4ea267985becf712dc6d9eed8b04c953b3fcfb339ebc87acd9804901"
 
 [[package]]
-name = "crivo-kernel"
-version = "0.1.0"
-dependencies = [
- "getrandom",
- "schemars",
- "serde",
- "serde_json",
- "thiserror",
- "tiny_http",
-]
-
-[[package]]
 name = "dyn-clone"
 version = "1.0.20"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -147,6 +135,18 @@ dependencies = [
  "quote",
  "serde_derive_internals",
  "syn",
+]
+
+[[package]]
+name = "semantic-kernel-rs"
+version = "0.1.0"
+dependencies = [
+ "getrandom",
+ "schemars",
+ "serde",
+ "serde_json",
+ "thiserror",
+ "tiny_http",
 ]
 
 [[package]]

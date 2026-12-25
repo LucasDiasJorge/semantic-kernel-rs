@@ -4,7 +4,7 @@
 //! um texto vira erro com `?` ou `.into()`.
 //!
 //! ```
-//! # use crivo_kernel::Resultado;
+//! # use semantic_kernel_rs::Resultado;
 //! fn dividir(a: f64, b: f64) -> Resultado<f64> {
 //!     if b == 0.0 {
 //!         return Err("não dá para dividir por zero".into());

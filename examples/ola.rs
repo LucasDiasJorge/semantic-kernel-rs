@@ -1,6 +1,6 @@
 //! O menor uso possível: `cargo run --example ola`.
 
-use crivo_kernel::prelude::*;
+use semantic_kernel_rs::prelude::*;
 
 fn main() -> Resultado<()> {
     let kernel = Kernel::construtor().motor(ClaudeCode::novo()).construir()?;

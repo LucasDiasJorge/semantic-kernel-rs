@@ -11,7 +11,7 @@ use crate::funcao::{schema_de, Funcao};
 /// Quem faz. Monte uma vez e reuse: executar não muda o agente.
 ///
 /// ```
-/// use crivo_kernel::prelude::*;
+/// use semantic_kernel_rs::prelude::*;
 /// use schemars::JsonSchema;
 /// use serde::Deserialize;
 ///
@@ -119,7 +119,7 @@ impl Agente {
     /// pede a ele. Assim um agente pode chamar outro.
     ///
     /// ```
-    /// # use crivo_kernel::prelude::*;
+    /// # use semantic_kernel_rs::prelude::*;
     /// let tradutor = Agente::novo("tradutor").instrucoes("Você traduz textos técnicos.").modelo("haiku");
     /// let plugin = Plugin::novo("texto")
     ///     .funcao(tradutor.como_funcao("traduzir", "Traduz um texto", "Traduza para {{idioma}}:\n\n{{texto}}"));

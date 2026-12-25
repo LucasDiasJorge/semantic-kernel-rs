@@ -64,7 +64,7 @@ pub(crate) fn em_texto(valor: &Value) -> String {
 /// Monta os [`Argumentos`](crate::Argumentos).
 ///
 /// ```
-/// use crivo_kernel::args;
+/// use semantic_kernel_rs::args;
 /// let a = args! { "cidade" => "Recife", "dias" => 3 };
 /// assert_eq!(a.texto("dias").as_deref(), Some("3"));
 /// assert!(args! {}.is_empty());

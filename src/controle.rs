@@ -11,7 +11,7 @@ pub(crate) type Progresso = Arc<dyn Fn(&str) + Send + Sync>;
 /// deixe um com o botão "Parar" e passe o outro para a execução.
 ///
 /// ```no_run
-/// # use crivo_kernel::prelude::*;
+/// # use semantic_kernel_rs::prelude::*;
 /// # use std::time::Duration;
 /// # fn f(kernel: Kernel, agente: Agente) -> Resultado<()> {
 /// let controle = Controle::novo()

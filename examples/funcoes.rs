@@ -1,7 +1,7 @@
 //! O modelo chama funções Rust deste programa: `cargo run --example funcoes`.
 
-use crivo_kernel::prelude::*;
 use schemars::JsonSchema;
+use semantic_kernel_rs::prelude::*;
 use serde::{Deserialize, Serialize};
 
 #[derive(Deserialize, JsonSchema)]
